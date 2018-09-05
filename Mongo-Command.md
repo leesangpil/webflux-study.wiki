@@ -1,0 +1,4 @@
+- show collections
+- db.{collection}.find()
+- db.{collection}.getIndexes()
+- db.{collection}.drop()
